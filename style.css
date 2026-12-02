@@ -57,6 +57,7 @@ body {
 .avatar {
     width: 180px;
     height: 180px;
+    margin-top: 10px;
     border-radius: 50%;
     object-fit: cover;
     padding: 10px;
@@ -64,10 +65,12 @@ body {
 }
 .nickname {
     font-weight: 300;
+    line-height: 1.2;
     letter-spacing: 1px;
     color: #ffffff;
     font-size: 1.8rem;
     margin-top: 30px;
+    text-align: center;
 }
 .username {
     font-weight: 400;
@@ -125,7 +128,7 @@ body {
     font-size: 2.2rem;
     font-weight: 100;
     color: rgba(0, 0, 0, 0.7);
-    padding-bottom: 5px ;
+    padding-bottom: 5px;
 }
 .stat-name {
     font-size: 0.75rem;
@@ -135,4 +138,28 @@ body {
 #border {
     border-left: 1px solid rgba(0, 0, 0, 0.2);
     border-right: 1px solid rgba(0, 0, 0, 0.2);
+}
+@media (max-width: 280px) {
+    .avatar {
+        margin-top: 25px;
+        width: 150px;
+        height: 150px;
+    }
+    .nickname {
+        margin-top: 15px;
+    }
+    .lowerPart {
+        padding: 40px 20px 40px 20px;
+    }
+    .stats {
+        gap: 10px;
+        flex-direction: column;
+    }
+    #border {
+        padding: 10px 0px 10px 0px;
+        border-left: 0px;
+        border-right: 0px;
+        border-top: 1px solid rgba(0, 0, 0, 0.2);
+        border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+    }
 }
