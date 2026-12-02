@@ -99,14 +99,6 @@ body {
 .button_between:active {
     background-color: #3496c8;
 }
-.avatar {
-    width: 180px;
-    height: 180px;
-    border-radius: 50%;
-    object-fit: cover;
-    padding: 10px;
-    border: 1px solid rgba(255, 255, 255, 0.2);
-}
 .lowerPart {
     display: flex;
     position: relative;
@@ -116,4 +108,31 @@ body {
     flex: 1; 
     min-height: 0; 
     overflow: hidden;
+}
+.stats {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.stat-container {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    align-items: center;
+    position: relative;
+}
+.stat-number {
+    font-size: 2.2rem;
+    font-weight: 100;
+    color: rgba(0, 0, 0, 0.7);
+    padding-bottom: 5px ;
+}
+.stat-name {
+    font-size: 0.75rem;
+    font-weight: 200;
+    color: rgba(0, 0, 0, 0.6);
+}
+#border {
+    border-left: 1px solid rgba(0, 0, 0, 0.2);
+    border-right: 1px solid rgba(0, 0, 0, 0.2);
 }
