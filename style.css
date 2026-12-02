@@ -10,3 +10,48 @@ body {
     background-repeat: no-repeat;
     background-color: lightblue; 
 }
+.parent {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.user_card {
+    font-family: 'Outfit', 'Plus Jakarta Sans', sans-serif;
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    width: 100%;
+    border-radius: 16px;
+    overflow: hidden;
+}
+.upperPart {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    min-height: 360px;
+    padding: 50px 20px 20px;
+    background: linear-gradient(
+        to bottom, 
+        rgba(43, 46, 91, 0.75) 0%, 
+        rgba(43, 46, 91, 1) 100%
+    );
+}
+.avatar {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    padding: 10px;
+}
+.lowerPart {
+    display: flex;
+    position: relative;
+    align-items: center;
+    padding: 60px 10px 60px 10px;
+    background-color: rgba(255, 255, 255, 1);
+    flex: 1; 
+    min-height: 0; 
+    overflow: hidden;
+}
