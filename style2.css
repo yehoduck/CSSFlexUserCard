@@ -90,10 +90,16 @@ body {
     font-size: 1.5rem;
     font-weight: bold;
     color: white;
-    background-color: rgba(66, 66, 66, 1);
+    background-color: rgb(66, 66, 66);
     cursor: pointer;
     border: none;
     flex-shrink: 0
+}
+#add:hover {
+    background-color: rgb(60, 60, 60);
+}
+#add:active {
+    background-color: rgb(55, 55, 55);
 }
 .icons {
     display: flex;
@@ -110,7 +116,13 @@ body {
     line-height: 1.5;
 }
 .icon:not(:last-child) {
-  border-right: 1px solid rgba(128, 128, 128, 0.5); 
+    border-right: 1px solid rgba(128, 128, 128, 0.5); 
+}
+.icon:hover {
+    color: rgba(128, 128, 128, 0.8);
+}
+.icon:active {
+    color: rgba(128, 128, 128, 1);
 }
 @media (max-width: 360px) {
     .avatar {
@@ -121,7 +133,7 @@ body {
         font-size: 2rem;
     }
     .bio {
-        font-size: 1rem;
+        font-size: 0.9rem;
     }
     .location {
         font-size: 0.8rem;
@@ -150,7 +162,7 @@ body {
         font-size: 1.5rem;
     }
     .bio {
-        font-size: 0.9rem;
+        font-size: 0.8rem;
     }
     .location {
         font-size: 0.7rem;
