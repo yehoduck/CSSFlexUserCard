@@ -67,8 +67,31 @@ body {
     margin: 20px 0px 20px 0px;
     border-color: rgba(0, 0, 0, 0.2);
 }
+.followers {
+    font-size: 2rem;
+    font-weight: 100;
+    color: rgba(0, 0, 0, 0.6);
+}
+.friends {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 100%;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
 .fAvatar {
     width: 50px;
     height: 50px;
     border-radius: 50%;
+}
+#add {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white;
+    background-color: rgba(66, 66, 66, 1);
+    cursor: pointer;
+    border: none;
+    flex-shrink: 0
 }
