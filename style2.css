@@ -112,3 +112,57 @@ body {
 .icon:not(:last-child) {
   border-right: 1px solid rgba(128, 128, 128, 0.5); 
 }
+@media (max-width: 360px) {
+    .avatar {
+        width: 150px;
+        height: 150px;
+    }
+    .nickname {
+        font-size: 2rem;
+    }
+    .bio {
+        font-size: 1rem;
+    }
+    .location {
+        font-size: 0.8rem;
+    }
+    .followers {
+        font-size: 1.5rem;
+    }
+    .fAvatar {
+        width: 40px;
+        height: 40px;
+    }
+    .icon {
+        font-size: 1.3rem; 
+    }
+}
+@media (max-width: 200px) { 
+    .user_card {
+        padding-top: 60px;
+        margin-top: 50px;
+    }
+    .avatar {
+        width: 100px;
+        height: 100px;
+    }
+    .nickname {
+        font-size: 1.5rem;
+    }
+    .bio {
+        font-size: 0.9rem;
+    }
+    .location {
+        font-size: 0.7rem;
+    }
+    .followers {
+        font-size: 1.3rem;
+    }
+    .fAvatar {
+        width: 36px;
+        height: 36px;
+    }
+    .icon {
+        font-size: 1.1rem; 
+    }
+}
