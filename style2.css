@@ -95,3 +95,20 @@ body {
     border: none;
     flex-shrink: 0
 }
+.icons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+.icon {
+    font-size: 1.5rem;
+    color: rgba(128, 128, 128, 0.7);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    line-height: 1.5;
+}
+.icon:not(:last-child) {
+  border-right: 1px solid rgba(128, 128, 128, 0.5); 
+}
