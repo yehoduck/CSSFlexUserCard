@@ -20,6 +20,7 @@ body {
     font-family: 'Outfit', 'Plus Jakarta Sans', sans-serif;
     display: flex;
     flex-direction: column;
+    min-width: 150px;
     max-width: 400px;
     width: 100%;
     border-radius: 16px;
@@ -53,6 +54,12 @@ body {
     cursor: pointer;
     color: rgba(255, 255, 255, 0.3);
     font-size: 1.1rem;
+}
+.button:hover {
+    color: rgba(255, 255, 255, 0.4);
+}
+.button:active {
+    color: rgba(255, 255, 255, 0.5);
 }
 .avatar {
     width: 180px;
